@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рівно. Ремонт квартир під ключ у Києві</title>
+<meta name="description" content="Ремонт квартир під ключ. Порахуйте ціну й термін за хвилину та викличте замірника.">
+<meta name="theme-color" content="#fdebd3">
+<meta property="og:title" content="Рівно. Ремонт квартир під ключ">
+<meta property="og:description" content="Рівні стіни, рівна ціна. Калькулятор ремонту й виклик замірника.">
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">До змісту</a>
+
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="Рівно"><span class="logo__vial" aria-hidden="true"><i></i></span><span data-t="brand">рівно</span></a>
+  <div class="lang" role="group" aria-label="Мова / Language">
+    <span aria-hidden="true">UA</span>
+    <button class="switch" id="lang" type="button" role="switch" aria-checked="false" aria-label="English version"><i></i></button>
+    <span aria-hidden="true">EN</span>
+  </div>
+  <nav class="nav" id="nav" aria-label="Меню">
+    <a href="#price" data-t="nav.price">Ціни</a>
+    <a href="#design" data-t="nav.design">Дизайн</a>
+    <a href="#calc" data-t="nav.calc">Калькулятор</a>
+    <a href="#weeks" data-t="nav.weeks">Етапи</a>
+    <a href="#rooms" data-t="nav.rooms">Кімнати</a>
+    <a class="btn nav__cta" href="#visit" data-t="cta.visit">Викликати замірника</a>
+  </nav>
+  <a class="btn top__cta" href="#visit" data-t="cta.visit">Викликати замірника</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i></i><i></i></button>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero__text">
+    <h1><span data-t="h1.a">Рівні стіни,</span><br><span data-t="h1.b">рівна ціна</span></h1>
+    <p class="lead" data-t="hero.lead">Ремонтуємо квартири під ключ у Києві. Ціну за метр і дату здачі пишемо в договорі до початку робіт.</p>
+    <div class="hero__act">
+      <a class="btn" href="#calc" data-t="cta.calc">Порахувати ремонт</a>
+      <p class="hero__from" data-t="hero.from">від 6 500 ₴ за м²</p>
+    </div>
+  </div>
+  <div class="level" id="level">
+    <div class="level__stage" aria-hidden="true">
+      <div class="level__tilt">
+        <img src="assets/img/room-before.webp" srcset="assets/img/room-before-s.webp 1000w, assets/img/room-before.webp 2000w" sizes="(max-width:900px) 150vw, 85vw" width="2000" height="1125" alt="" fetchpriority="high">
+        <img class="level__after" src="assets/img/room-after.webp" srcset="assets/img/room-after-s.webp 1000w, assets/img/room-after.webp 2000w" sizes="(max-width:900px) 150vw, 85vw" width="2000" height="1125" alt="" fetchpriority="high">
+      </div>
+    </div>
+    <div class="level__bar">
+      <p class="level__say" id="levelSay" aria-live="polite">Вирівняйте кімнату</p>
+      <div class="vial">
+        <span class="vial__marks" aria-hidden="true"></span>
+        <span class="vial__bubble" aria-hidden="true"><svg viewBox="0 0 40 12" width="40" height="12"><path d="M7 1 2 6l5 5M33 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <input id="levelRange" type="range" min="0" max="100" step="0.5" value="28" aria-label="Рівень: кімната до і після ремонту">
+      </div>
+      <p class="level__deg" id="levelDeg" aria-hidden="true">1,4°</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec price" id="price">
+  <div class="head" data-in>
+    <h2 data-t="price.h">Скільки коштує ремонт</h2>
+    <p data-t="price.p">Роботи, чорнові та чистові матеріали вже в ціні метра.</p>
+  </div>
+  <div class="packs">
+    <article class="pack" data-in>
+      <p class="pack__sum"><span data-t="from">від</span> <b>6 500 ₴</b> <span data-t="per">за м²</span></p>
+      <h3 data-t="pack1.h">Косметичний</h3>
+      <p data-t="pack1.p">Фарбуємо стіни, міняємо підлогу, плінтуси й двері. Комунікації не чіпаємо.</p>
+      <a class="btn btn--soft" href="#calc" data-type="cosm" data-t="pack.go">Порахувати</a>
+    </article>
+    <article class="pack" data-in>
+      <p class="pack__sum"><span data-t="from">від</span> <b>14 500 ₴</b> <span data-t="per">за м²</span></p>
+      <h3 data-t="pack2.h">Капітальний</h3>
+      <p data-t="pack2.p">Нова електрика й труби, штукатурка за маяками, стяжка, плитка, чисте оздоблення.</p>
+      <a class="btn btn--soft" href="#calc" data-type="cap" data-t="pack.go">Порахувати</a>
+    </article>
+    <article class="pack pack--dark" data-in>
+      <p class="pack__sum"><span data-t="from">від</span> <b>22 000 ₴</b> <span data-t="per">за м²</span></p>
+      <h3 data-t="pack3.h">Дизайнерський</h3>
+      <p data-t="pack3.p">Капітальний ремонт за проєктом під вас. Дизайн-проєкт і нагляд дизайнера в ціні.</p>
+      <a class="btn" href="#calc" data-type="des" data-t="pack.go">Порахувати</a>
+    </article>
+  </div>
+</section>
+
+<section class="tags" aria-labelledby="tagsH">
+  <div class="tags__pic"><img src="assets/img/teal.webp" srcset="assets/img/teal-s.webp 800w, assets/img/teal.webp 2000w" sizes="100vw" width="2000" height="1333" loading="lazy" alt="Вітальня з бірюзовими стінами, помаранчевим кріслом і дерев’яною підлогою" data-ta="alt.teal"></div>
+  <div class="tags__body">
+    <h2 id="tagsH" data-t="tags.h">Цінники на кімнаті</h2>
+    <ul class="tags__list">
+      <li class="tag" style="--x:45%;--y:6%"><span data-t="tag1">Стеля під фарбування</span><b>620 ₴/м²</b></li>
+      <li class="tag" style="--x:7%;--y:41%"><span data-t="tag2">Двері з установкою</span><b data-t="tag2.p">від 14 000 ₴</b></li>
+      <li class="tag" style="--x:50%;--y:30%"><span data-t="tag3">Відкоси вікна</span><b data-t="tag3.p">750 ₴/м</b></li>
+      <li class="tag tag--r" style="--x:97%;--y:49%"><span data-t="tag4">Стіни: шпаклівка й фарба</span><b>540 ₴/м²</b></li>
+      <li class="tag tag--r" style="--x:97%;--y:81%"><span data-t="tag5">Паркетна дошка</span><b>1 900 ₴/м²</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec more" aria-labelledby="moreH">
+  <h2 class="h3" id="moreH" data-in data-t="more.h">Окремі роботи</h2>
+  <dl class="more__list" data-in>
+    <div><dt data-t="m1">Штукатурка за маяками</dt><dd>420 ₴/м²</dd></div>
+    <div><dt data-t="m2">Укладання плитки</dt><dd>1 100 ₴/м²</dd></div>
+    <div><dt data-t="m3">Розетка або вимикач</dt><dd>750 ₴</dd></div>
+    <div><dt data-t="m4">Стяжка підлоги</dt><dd>480 ₴/м²</dd></div>
+    <div><dt data-t="m5">Тепла підлога</dt><dd>1 350 ₴/м²</dd></div>
+    <div><dt data-t="m6">Виведення води під прилад</dt><dd>2 200 ₴</dd></div>
+    <div><dt data-t="m7">Демонтаж і вивіз сміття</dt><dd>390 ₴/м²</dd></div>
+    <div><dt data-t="m8">Виїзд замірника</dt><dd data-t="free">0 ₴</dd></div>
+  </dl>
+</section>
+
+<section class="sec design" id="design">
+  <div class="head" data-in>
+    <h2 data-t="des.h">Зробимо ремонт під вас</h2>
+    <p data-t="des.p">Дизайнер спочатку розпитує, як ви живете, а вже потім малює.</p>
+  </div>
+  <div class="bento">
+    <figure class="shot shot--l" data-in><img src="assets/img/samples.webp" srcset="assets/img/samples-s.webp 800w, assets/img/samples.webp 1500w" sizes="(max-width:900px) 100vw, 60vw" width="1500" height="1091" loading="lazy" alt="Рука тримає помаранчевий зразок тканини над зразками підлоги й дерева" data-ta="alt.samples"><figcaption class="chip"><span data-t="chip1">Дизайн-проєкт</span><b>650 ₴/м²</b></figcaption></figure>
+    <div class="note" data-in><h3 data-t="d1.h">Під ваші звички</h3><p data-t="d1.p">Хто готує, де сохне білизна, скільки людей зранку у ванній. З цих відповідей виходить планування.</p>
+      <ul><li data-t="d1.a">Два варіанти планування</li><li data-t="d1.b">3D-вигляд кожної кімнати</li><li data-t="d1.c">Креслення для майстрів</li></ul></div>
+    <div class="note" data-in><h3 data-t="d2.h">Кухня, де готують</h3><p data-t="d2.p">Стільниця між плитою й мийкою не вужча за 60 см, а розетка там, де справді стоїть кавоварка.</p>
+      <ul><li data-t="d2.a">Світло над робочою зоною</li><li data-t="d2.b">Шафи до стелі</li><li data-t="d2.c">Фарба, яку можна мити</li></ul></div>
+    <figure class="shot shot--r" data-in><img src="assets/img/kitchen.webp" srcset="assets/img/kitchen-s.webp 800w, assets/img/kitchen.webp 1500w" sizes="(max-width:900px) 100vw, 60vw" width="1500" height="1000" loading="lazy" alt="Кухня з оливковими шафами й паркетом ялинкою" data-ta="alt.kitchen"><figcaption class="chip"><span data-t="chip2">Кухня 9 м²</span><b data-t="chip2.p">від 198 000 ₴</b></figcaption></figure>
+    <figure class="shot shot--l" data-in><img src="assets/img/bath.webp" srcset="assets/img/bath-s.webp 800w, assets/img/bath.webp 1500w" sizes="(max-width:900px) 100vw, 60vw" width="1500" height="1000" loading="lazy" alt="Ванна кімната в зеленій глянцевій плитці" data-ta="alt.bath"><figcaption class="chip"><span data-t="chip3">Ванна 5 м²</span><b data-t="chip3.p">від 110 000 ₴</b></figcaption></figure>
+    <div class="note" data-in><h3 data-t="d3.h">Сміливий колір</h3><p data-t="d3.p">Викладаємо зразок плитки у вашій ванній і дивимося на нього вдень та ввечері. Потім замовляємо.</p>
+      <ul><li data-t="d3.a">Зразки привозимо додому</li><li data-t="d3.b">Розкладка плитки до міліметра</li><li data-t="d3.c">Запас на підрізку пораховано</li></ul></div>
+  </div>
+</section>
+
+<section class="sec calc" id="calc">
+  <h2 data-in data-t="calc.h">Порахуйте свій ремонт</h2>
+  <div class="calc__grid">
+    <form class="calc__form" id="calcForm" data-in>
+      <div class="field">
+        <label for="area" data-t="calc.area">Площа квартири</label>
+        <div class="area"><input class="area__num" id="areaNum" type="number" inputmode="numeric" min="15" max="200" value="60" aria-label="Площа, м²"><span>м²</span></div>
+        <input class="slide" id="area" type="range" min="15" max="200" value="60">
+      </div>
+      <fieldset class="field"><legend data-t="calc.type">Який ремонт</legend>
+        <div class="opts opts--3">
+          <label><input type="radio" name="type" value="cosm"><span><b data-t="pack1.h">Косметичний</b><small>6 500 ₴/м²</small></span></label>
+          <label><input type="radio" name="type" value="cap" checked><span><b data-t="pack2.h">Капітальний</b><small>14 500 ₴/м²</small></span></label>
+          <label><input type="radio" name="type" value="des"><span><b data-t="pack3.h">Дизайнерський</b><small>22 000 ₴/м²</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field"><legend data-t="calc.home">Яке житло</legend>
+        <div class="opts opts--2">
+          <label><input type="radio" name="home" value="new" checked><span><b data-t="calc.new">Новобудова</b><small data-t="calc.new.s">без демонтажу</small></span></label>
+          <label><input type="radio" name="home" value="old"><span><b data-t="calc.old">Вторинка</b><small data-t="calc.old.s">демонтаж +900 ₴/м²</small></span></label>
+        </div>
+      </fieldset>
+      <label class="check"><input type="checkbox" id="proj"><span class="check__box" aria-hidden="true"></span><span id="projText">Додати дизайн-проєкт, +650 ₴/м²</span></label>
+    </form>
+    <div class="calc__out" data-in>
+      <h3 data-t="calc.sum">Ваш ремонт</h3>
+      <p class="calc__sum" id="sum">870 000 ₴</p>
+      <p class="calc__when" id="when" aria-live="polite"></p>
+      <dl id="split"></dl>
+      <a class="btn" href="#visit" data-t="calc.go">Зафіксувати ціну на замірі</a>
+      <p class="fine" data-t="calc.fine">Орієнтовний розрахунок. Точну суму пишемо в договорі після заміру.</p>
+    </div>
+  </div>
+</section>
+
+<section class="weeks" id="weeks">
+  <div class="weeks__in">
+    <div class="head" data-in>
+      <h2 data-t="weeks.h">Ремонт по тижнях</h2>
+      <p id="weeksFor"></p>
+    </div>
+    <div class="gantt" data-in>
+      <div class="gantt__axis" id="axis" aria-hidden="true"></div>
+      <ol id="gantt"></ol>
+    </div>
+    <p class="weeks__pay" data-in data-t="weeks.pay">Платите після кожного етапу, коли самі перевірили роботу рівнем.</p>
+  </div>
+</section>
+
+<section class="sec incl" aria-labelledby="inclH">
+  <h2 id="inclH" data-in data-t="incl.h">Що входить у ціну</h2>
+  <div class="incl__grid">
+    <div class="incl__card" data-in><h3 data-t="incl.y">Уже враховано</h3>
+      <ul><li data-t="y1">Усі роботи за кошторисом</li><li data-t="y2">Чорнові матеріали: суміші, кабель, труби</li><li data-t="y3">Чистові матеріали: фарба, плитка, підлога, двері</li><li data-t="y4">Доставка й підйом на поверх</li><li data-t="y5">Вивіз сміття та прибирання перед здачею</li><li data-t="y6">Гарантія 3 роки в договорі</li></ul></div>
+    <div class="incl__card incl__card--dark" data-in><h3 data-t="incl.n">Рахуємо окремо</h3>
+      <ul><li data-t="n1">Меблі, кухня та техніка</li><li data-t="n2">Кондиціонери й вентиляція</li><li data-t="n3">Заміна вікон</li><li data-t="n4">Узгодження перепланування</li></ul>
+      <p data-t="incl.p">Називаємо ці суми на замірі, а не посеред ремонту.</p></div>
+  </div>
+</section>
+
+<section class="sec rooms" id="rooms">
+  <div class="head" data-in>
+    <h2 data-t="rooms.h">Скільки коштують такі кімнати</h2>
+    <p data-t="rooms.p">Чотири інтер’єри та ціна, за яку ми зробили б схожий.</p>
+  </div>
+  <div class="rooms__grid">
+    <figure data-in><div class="crop"><img src="assets/img/teal2.webp" srcset="assets/img/teal2-s.webp 800w, assets/img/teal2.webp 1400w" sizes="(max-width:900px) 100vw, 58vw" width="1400" height="933" loading="lazy" alt="Вітальня зі смугастим диваном і високими вікнами" data-ta="alt.r1"></div><figcaption><b data-t="r1.h">Вітальня, 28 м²</b><span data-t="r1.p">Дизайнерський, 616 000 ₴</span></figcaption></figure>
+    <figure data-in><div class="crop"><img src="assets/img/chevron.webp" srcset="assets/img/chevron-s.webp 800w, assets/img/chevron.webp 1100w" sizes="(max-width:900px) 100vw, 40vw" width="1100" height="733" loading="lazy" alt="Душова з синьо-білою плиткою ялинкою" data-ta="alt.r2"></div><figcaption><b data-t="r2.h">Ванна, 4 м²</b><span data-t="r2.p">Капітальний, 58 000 ₴</span></figcaption></figure>
+    <figure data-in><div class="crop"><img src="assets/img/mint.webp" srcset="assets/img/mint-s.webp 800w, assets/img/mint.webp 1400w" sizes="(max-width:900px) 100vw, 40vw" width="1400" height="933" loading="lazy" alt="Вітальня з м’ятною стіною й трьома картинами" data-ta="alt.r3"></div><figcaption><b data-t="r3.h">Вітальня, 24 м²</b><span data-t="r3.p">Косметичний, 156 000 ₴</span></figcaption></figure>
+    <figure data-in><div class="crop"><img src="assets/img/loft.webp" srcset="assets/img/loft-s.webp 800w, assets/img/loft.webp 1500w" sizes="(max-width:900px) 100vw, 58vw" width="1500" height="1000" loading="lazy" alt="Кухня-вітальня з барною стійкою й оливковим диваном" data-ta="alt.r4"></div><figcaption><b data-t="r4.h">Кухня-вітальня, 42 м²</b><span data-t="r4.p">Дизайнерський, 924 000 ₴</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <img class="visit__pic" src="assets/img/screed.webp" srcset="assets/img/screed-s.webp 800w, assets/img/screed.webp 1500w" sizes="100vw" width="1500" height="1000" loading="lazy" alt="Майстер міряє гіпсокартон складаним метром" data-ta="alt.visit">
+  <div class="visit__card" data-in>
+    <form id="visitForm" novalidate>
+      <h2 data-t="visit.h">Приїдемо й поміряємо</h2>
+      <p data-t="visit.p">Замір безкоштовний і триває близько години. Кошторис надішлемо за два дні.</p>
+      <p class="visit__sum" id="visitSum"></p>
+      <div class="inp"><label for="name" data-t="f.name">Ім’я</label><input id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="inp"><label for="tel" data-t="f.tel">Телефон</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380" required aria-describedby="e-tel"><p class="err" id="e-tel"></p></div>
+      <div class="inp"><label for="date" data-t="f.date">Коли зручно</label><input id="date" name="date" type="date" required aria-describedby="e-date"><p class="err" id="e-date"></p></div>
+      <button class="btn btn--w" data-t="cta.visit">Викликати замірника</button>
+    </form>
+    <div class="done" id="done" hidden tabindex="-1"><span class="logo__vial done__vial" aria-hidden="true"><i></i></span><h2 data-t="done.h">Усе рівно</h2><p id="doneText"></p><button class="btn btn--soft" type="button" id="again" data-t="done.again">Змінити заявку</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__cols">
+    <p class="foot__say" data-t="foot.say">Ремонт квартир під ключ у Києві та області</p>
+    <ul><li><a href="#price" data-t="nav.price">Ціни</a></li><li><a href="#design" data-t="nav.design">Дизайн</a></li><li><a href="#calc" data-t="nav.calc">Калькулятор</a></li><li><a href="#weeks" data-t="nav.weeks">Етапи</a></li></ul>
+    <ul><li><a href="tel:+380440000000">+380 44 000 00 00</a></li><li><a href="mailto:hello@rivno.example">hello@rivno.example</a></li><li data-t="foot.hours">Пн–Сб, 9:00–19:00</li></ul>
+    <p class="foot__fine"><span data-t="foot.fine">Концепт для портфоліо: компанія вигадана, ціни орієнтовні, форма нічого не надсилає. Кадр «до» на першому екрані є 3D-візуалізацією.</span> <span data-t="foot.photo">Фото:</span> <a href="https://unsplash.com/license" rel="noopener">Unsplash</a>. 3D: <a href="https://polyhaven.com/license" rel="noopener">Poly Haven</a>, CC0.</p>
+  </div>
+  <p class="foot__big" aria-hidden="true" data-t="brand">рівно</p>
+</footer>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
