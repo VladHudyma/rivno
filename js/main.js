@@ -54,7 +54,8 @@ function setLang(l) {
   $('.area span').textContent = l === 'en' ? 'm²' : 'м²';
   const b = $('#lang'); b.setAttribute('aria-checked', l === 'en'); b.setAttribute('aria-label', t().lang);
   const u = new URL(location); l === 'en' ? u.searchParams.set('lang', 'en') : u.searchParams.delete('lang');
-  try { history.replaceState(null, '', u); } catch {}
+  u.searchParams.delete('type'); try { history.replaceState(null, '', u); } catch {}
+  $$('[data-page]').forEach(a => { const p = new URL(a.href); l === 'en' ? p.searchParams.set('lang', 'en') : p.searchParams.delete('lang'); a.href = p.href; });
   $$('.err').forEach(e => e.textContent = ''); $$('[aria-invalid]').forEach(e => e.removeAttribute('aria-invalid'));
   level(); calc(true); if (!$('#done').hidden) showDone();
 }
@@ -140,6 +141,8 @@ if ('IntersectionObserver' in window && !still.matches) {
   $$('[data-in]').forEach(e => io.observe(e));
 } else $$('[data-in]').forEach(e => e.classList.add('in'));
 
-setLang(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'uk');
+const ask = new URLSearchParams(location.search); // з текстових сторінок: index.html?type=cap#calc
+if (Object.hasOwn(RATE, ask.get('type'))) form.elements.type.value = ask.get('type');
+setLang(ask.get('lang') === 'en' ? 'en' : 'uk');
 if (!still.matches) { range.value = 6; level(); setTimeout(() => +range.value === 6 && glide(28, 1700), 500); }
 })();

@@ -12,10 +12,12 @@
 
 - Ціни й терміни калькулятора: перші рядки `js/main.js` (`RATE`, `OLD`, `PROJECT`, `weeksFor`, `STAGES`). Ті самі ціни написані текстом в `index.html`.
 - Українські тексти: `index.html`. Англійські: `js/i18n.js`.
+- Підвал повторюється в `index.html`, `about.html`, `oferta.html`, `privacy.html`: міняти в усіх чотирьох. The footer is repeated in all four pages.
 
 ## Для реального клієнта / Before real use
 
 - Замінити назву, контакти, ціни, гарантію та умови: усе вигадане. Replace all fictional details.
+- Тексти оферти й політики: зразки, їх має перевірити юрист. Посилання на соцмережі ведуть на головні сторінки Instagram і Telegram. The offer and privacy texts are samples; social links are placeholders.
 - Форма нічого не надсилає. The form sends nothing.
 - `og:image` потребує повної адреси. `og:image` needs an absolute URL.
 
